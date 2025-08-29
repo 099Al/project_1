@@ -1,0 +1,3 @@
+[submodule "src/src2"]
+	path = src/src2
+	url = git@github.com:099Al/project_sub.git
